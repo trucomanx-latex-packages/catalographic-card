@@ -1,0 +1,108 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage[utf8]{inputenc}
+
+\usepackage{catalographic-card}
+\usepackage{lipsum}
+
+%opening
+\title{catalographic-card package}
+\author{Fernando Pujaico Rivera}
+
+
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Creates a book catalographic card.
+\end{abstract}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Install package}
+Put the catalographic-card.sty file in any of this location
+\begin{itemize}
+\item Put the \texttt{catalographic-card.sty} file in the same path of main tex file.
+\item Execute the commmand:
+\begin{verbatim}
+kpsewhich -var-value=TEXMFHOME
+\end{verbatim}
+and this returns the path of local tex files. By example if returns 
+\begin{verbatim}
+/home/username/texmf
+\end{verbatim}
+then, put the \texttt{catalographic-card.sty} file in the directory.
+\begin{verbatim}
+/home/username/texmf/tex/latex/catalographic-card/catalographic-card.sty
+\end{verbatim}
+\end{itemize}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Load the package}
+To load the package use the next command in the preamble of main tex document.
+
+\begin{verbatim}
+\usepackage{catalographic-card}
+\end{verbatim}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Using the package}
+Next, they are shown some examples use of all macros in the package.\\
+
+\subsection{By default}
+\begin{verbatim}
+\FichaCatalografica 
+\end{verbatim}
+
+\FichaCatalografica
+
+\subsection{Setting all variables}
+
+\begin{verbatim}
+\SetCardColorFrame{yellow!10}
+\SetBookAuthorLastName{Pujaico Rivera}
+\SetBookAuthorName{Fernando}
+\SetBookAuthorYearBorn{1982}
+\SetBookTitle{Binary land}
+\SetBookSubTitle{The true history}
+\SetBookPublishingPlace{Peru}
+\SetBookPublishingEditor{Wiracocha}
+\SetBookPublishingYear{2020}
+\SetBookPaperSize{21.0x29.7cm}
+\SetBookHasBibliography{Has bibliography}
+\SetBookISBN{1234567890}
+\SetBookKeyWordA{Key word 1}
+\SetBookKeyWordB{Key word 2}
+\SetBookKeyWordC{Key word 3}
+\SetBookSearchBy{Título}
+\SetBookCDD{123.45}
+\SetBookCDU{123.4}
+
+\FichaCatalografica 
+\end{verbatim}
+
+\SetCardColorFrame{yellow!10}
+\SetBookAuthorLastName{Pujaico Rivera}
+\SetBookAuthorName{Fernando}
+\SetBookAuthorYearBorn{1982}
+\SetBookTitle{Binary land}
+\SetBookSubTitle{The true history}
+\SetBookPublishingPlace{Peru}
+\SetBookPublishingEditor{Wiracocha}
+\SetBookPublishingYear{2020}
+\SetBookPaperSize{21.0x29.7cm}
+\SetBookHasBibliography{Has bibliography}
+\SetBookISBN{1234567890}
+\SetBookKeyWordA{Key word 1}
+\SetBookKeyWordB{Key word 2}
+\SetBookKeyWordC{Key word 3}
+\SetBookSearchBy{Título}
+\SetBookCDD{123.45}
+\SetBookCDU{123.4}
+\FichaCatalografica
+
+
+\end{document}
