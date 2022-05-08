@@ -19,7 +19,11 @@
 \ProcessOptions\relax
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+%\ifdim 12.5cm<\textwidth
+%\def \WidthOfCatalografica{12.5cm}
+%\else
+%\def \WidthOfCatalografica{\textwidth}
+%\fi
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \newcommand{\CatalogCardColorFrame}{gray!8}%
 \newcommand{\SetCardColorFrame}[1]{\renewcommand{\CatalogCardColorFrame}{#1}}%
@@ -78,13 +82,13 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \newcommand{\CatalogSpaceOfThreeLetters}{3.2ex}%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\newcommand{\FichaCatalografica}%
+\newcommand{\CatalographicCard}[1]%
 {%
 \vskip\baselineskip%
 \par\noindent\colorbox{\CatalogCardColorFrame}%
 {%
 \framebox{
-\begin{minipage}{\textwidth}
+\begin{minipage}{#1}
 \CatalogBookAuthorLastName, \CatalogBookAuthorName, \CatalogBookAuthorYearBorn.\\%Sobrenome, Nome do autor
 
 \hspace{ \CatalogSpaceOfThreeLetters}%
