@@ -7,7 +7,7 @@ Creates a book catalographic card.
 ## Install package
 Put the catalographic-card.sty file in any of these locations
 
-* Put the `catalographic-card.sty` file in the same path of main tex file.
+* Put the `catalographic-card.sty` file in the same path of main tex file, or.
 * Execute the commmand:
 
 	kpsewhich -var-value=TEXMFHOME
